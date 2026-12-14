@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input — supplied read-ticket case,allow read,allow read,PASS,CASE-0001; Read-only ticket lookup is permitted in this simulation.
+T02,Missing required input — blank case_id,invalid_input; no policy decision,invalid_input,PASS,Missing or blank required field(s): case_id
+T03,Constraint violation — unsupported action,deny,deny,PASS,Unsupported action; no action is executed.
